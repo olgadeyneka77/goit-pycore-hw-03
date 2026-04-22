@@ -12,7 +12,6 @@ def normalize_phone(phone_number):
     # 2. Логіка додавання префікса +38
     if cleaned_number.startswith('+'):
         # Якщо вже починається з '+', перевіряємо чи це повний код
-        # (Наприклад, якщо було +380..., воно так і залишиться)
         normalized = cleaned_number
     elif cleaned_number.startswith('380'):
         # Якщо починається з 380, просто додаємо '+'

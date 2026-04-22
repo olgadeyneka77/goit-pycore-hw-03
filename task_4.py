@@ -1,7 +1,7 @@
 from datetime import datetime, timedelta
 
 def get_upcoming_birthdays(users):
-    # Отримуємо поточну дату (тільки дату без часу)
+    # Отримуємо поточну дату  (без часу)
     today = datetime.today().date()
  
     upcoming_birthdays = []
